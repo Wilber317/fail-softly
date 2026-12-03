@@ -1,4 +1,3 @@
-
 public class FailSoft {
 
     private int a[]; // reference to array
